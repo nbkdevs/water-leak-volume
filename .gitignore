@@ -6,3 +6,4 @@ target/
 .dart_tool/
 *.gem
 .DS_Store
+*.egg-info/
