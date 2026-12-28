@@ -1,0 +1,14 @@
+# Water Leak Volume Assistant
+
+> Residential leak-rate gallon estimates, water weight calculations, and 15-minute water-meter leak test steps.
+
+- Homepage: [water damage restoration Wilmer](https://waterdamagewilmer.com/)
+- Source: https://github.com/nbkdevs/water-leak-volume
+- Related: https://github.com/nbkdevs/room-water-damage-cost
+
+## Quick Formula
+- Gallons lost = `GPM * minutes` (or `GPH * hours`); water weight = `gallons * 8.345 lbs`.
+- 1/16" pinhole ≈ 60 gal/hr; 1/8" split hose ≈ 210 gal/hr; burst 1/2" line ≈ 480–720 gal/hr.
+
+## Disclaimer
+Outputs are general planning estimates and documentation aids only. They are not a substitute for an on-site professional inspection, make no health claims, and provide no insurance coverage advice or guarantees.
